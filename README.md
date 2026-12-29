@@ -5,11 +5,11 @@ Local IoT system: **SQLite → Python simulator → Mosquitto (MQTT) → Python 
 
 ## 1. Team
 
-| Member | Student no. | Main responsibilities |
-|---|---|---|
-| _Anıl Ata Çevik_ | _230446031_ | _simulator, dataset generator, tests_ |
-| _Mehmet Efe Binicioğlu_ | _230446046_ | _subscriber, validation, alert rules_ |
-| _Mehmet Berdan Gencer_ | _230446048_ | _dashboard, charts, documentation_ |
+| Member | Main responsibilities |
+|---|---|
+| _Anıl Ata Çevik_ | _simulator, dataset generator, tests_ |
+| _Mehmet Efe Binicioğlu_ | _subscriber, validation, alert rules_ |
+| _Mehmet Berdan Gencer_ | _dashboard, charts, documentation_ |
 
 ## 2. Use case
 
