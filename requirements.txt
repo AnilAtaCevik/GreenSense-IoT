@@ -1,0 +1,8 @@
+paho-mqtt>=2.1
+streamlit>=1.50
+plotly>=5.20
+pandas>=2.0
+pytest>=8.0
+# optional - only for scripts/capture_screenshots.py and scripts/make_architecture_diagram.py
+# playwright
+# matplotlib

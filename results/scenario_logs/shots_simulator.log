@@ -1,0 +1,65 @@
+2026-12-25 23:17:57,645 | INFO    | simulator | replay started: 690 rows, interval=0.1s, speed=1.0
+2026-12-25 23:17:57,652 | INFO    | simulator | connected to broker
+2026-12-25 23:17:59,589 | INFO    | simulator | progress: 20 messages sent (row 20/690)
+2026-12-25 23:18:00,096 | INFO    | simulator | fault injected: duplicate
+2026-12-25 23:18:01,631 | INFO    | simulator | progress: 40 messages sent (row 40/690)
+2026-12-25 23:18:02,660 | INFO    | simulator | fault injected: garbage
+2026-12-25 23:18:03,680 | INFO    | simulator | progress: 60 messages sent (row 60/690)
+2026-12-25 23:18:05,208 | INFO    | simulator | fault injected: wrong_type
+2026-12-25 23:18:05,722 | INFO    | simulator | progress: 80 messages sent (row 80/690)
+2026-12-25 23:18:07,753 | INFO    | simulator | fault injected: unknown_metric
+2026-12-25 23:18:07,755 | INFO    | simulator | progress: 100 messages sent (row 100/690)
+2026-12-25 23:18:09,785 | INFO    | simulator | progress: 120 messages sent (row 120/690)
+2026-12-25 23:18:10,295 | INFO    | simulator | fault injected: missing_field
+2026-12-25 23:18:11,832 | INFO    | simulator | progress: 140 messages sent (row 140/690)
+2026-12-25 23:18:12,849 | INFO    | simulator | fault injected: duplicate
+2026-12-25 23:18:13,872 | INFO    | simulator | progress: 160 messages sent (row 160/690)
+2026-12-25 23:18:15,403 | INFO    | simulator | fault injected: garbage
+2026-12-25 23:18:15,914 | INFO    | simulator | progress: 180 messages sent (row 180/690)
+2026-12-25 23:18:17,947 | INFO    | simulator | fault injected: wrong_type
+2026-12-25 23:18:17,951 | INFO    | simulator | progress: 200 messages sent (row 200/690)
+2026-12-25 23:18:19,983 | INFO    | simulator | progress: 220 messages sent (row 220/690)
+2026-12-25 23:18:20,490 | INFO    | simulator | fault injected: unknown_metric
+2026-12-25 23:18:22,016 | INFO    | simulator | progress: 240 messages sent (row 240/690)
+2026-12-25 23:18:23,030 | INFO    | simulator | fault injected: missing_field
+2026-12-25 23:18:24,052 | INFO    | simulator | progress: 260 messages sent (row 260/690)
+2026-12-25 23:18:25,576 | INFO    | simulator | fault injected: duplicate
+2026-12-25 23:18:26,094 | INFO    | simulator | progress: 280 messages sent (row 280/690)
+2026-12-25 23:18:28,126 | INFO    | simulator | fault injected: garbage
+2026-12-25 23:18:28,128 | INFO    | simulator | progress: 300 messages sent (row 300/690)
+2026-12-25 23:18:30,158 | INFO    | simulator | progress: 320 messages sent (row 320/690)
+2026-12-25 23:18:30,666 | INFO    | simulator | fault injected: wrong_type
+2026-12-25 23:18:32,196 | INFO    | simulator | progress: 340 messages sent (row 340/690)
+2026-12-25 23:18:33,210 | INFO    | simulator | fault injected: unknown_metric
+2026-12-25 23:18:34,228 | INFO    | simulator | progress: 360 messages sent (row 360/690)
+2026-12-25 23:18:35,753 | INFO    | simulator | fault injected: missing_field
+2026-12-25 23:18:36,262 | INFO    | simulator | progress: 380 messages sent (row 380/690)
+2026-12-25 23:18:38,295 | INFO    | simulator | fault injected: duplicate
+2026-12-25 23:18:38,299 | INFO    | simulator | progress: 400 messages sent (row 400/690)
+2026-12-25 23:18:40,326 | INFO    | simulator | progress: 420 messages sent (row 420/690)
+2026-12-25 23:18:40,832 | INFO    | simulator | fault injected: garbage
+2026-12-25 23:18:42,358 | INFO    | simulator | progress: 440 messages sent (row 440/690)
+2026-12-25 23:18:43,373 | INFO    | simulator | fault injected: wrong_type
+2026-12-25 23:18:44,400 | INFO    | simulator | progress: 460 messages sent (row 460/690)
+2026-12-25 23:18:45,924 | INFO    | simulator | fault injected: unknown_metric
+2026-12-25 23:18:46,434 | INFO    | simulator | progress: 480 messages sent (row 480/690)
+2026-12-25 23:18:48,467 | INFO    | simulator | fault injected: missing_field
+2026-12-25 23:18:48,471 | INFO    | simulator | progress: 500 messages sent (row 500/690)
+2026-12-25 23:18:50,502 | INFO    | simulator | progress: 520 messages sent (row 520/690)
+2026-12-25 23:18:51,008 | INFO    | simulator | fault injected: duplicate
+2026-12-25 23:18:52,537 | INFO    | simulator | progress: 540 messages sent (row 540/690)
+2026-12-25 23:18:53,554 | INFO    | simulator | fault injected: garbage
+2026-12-25 23:18:54,571 | INFO    | simulator | progress: 560 messages sent (row 560/690)
+2026-12-25 23:18:56,099 | INFO    | simulator | fault injected: wrong_type
+2026-12-25 23:18:56,608 | INFO    | simulator | progress: 580 messages sent (row 580/690)
+2026-12-25 23:18:58,641 | INFO    | simulator | fault injected: unknown_metric
+2026-12-25 23:18:58,643 | INFO    | simulator | progress: 600 messages sent (row 600/690)
+2026-12-25 23:19:00,681 | INFO    | simulator | progress: 620 messages sent (row 620/690)
+2026-12-25 23:19:01,192 | INFO    | simulator | fault injected: missing_field
+2026-12-25 23:19:02,716 | INFO    | simulator | progress: 640 messages sent (row 640/690)
+2026-12-25 23:19:03,738 | INFO    | simulator | fault injected: duplicate
+2026-12-25 23:19:04,754 | INFO    | simulator | progress: 660 messages sent (row 660/690)
+2026-12-25 23:19:06,284 | INFO    | simulator | fault injected: garbage
+2026-12-25 23:19:06,793 | INFO    | simulator | progress: 680 messages sent (row 680/690)
+2026-12-25 23:19:07,912 | INFO    | simulator | replay finished: 690 messages sent
+2026-12-25 23:19:08,813 | WARNING | simulator | disconnected from broker (Normal disconnection) - will retry

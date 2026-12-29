@@ -1,0 +1,54 @@
+2026-12-25 23:09:32,269 | INFO    | subscriber | subscriber started - waiting for messages (Ctrl+C to stop)
+2026-12-25 23:09:32,271 | INFO    | subscriber | connected to broker, subscribed to iot/agri/+/+ (session_present=False)
+2026-12-25 23:09:34,756 | WARNING | subscriber | rejected message on iot/agri/gh01/humidity: duplicate event_id
+2026-12-25 23:09:35,789 | WARNING | subscriber | rejected message on iot/agri/gh01/soil_moisture: payload is not valid UTF-8 JSON
+2026-12-25 23:09:36,241 | WARNING | subscriber | rejected message on iot/agri/gh01/humidity: missing measurement (value is null)
+2026-12-25 23:09:36,735 | WARNING | subscriber | missing measurements - gh01/humidity: ~1 samples absent (120s gap)
+2026-12-25 23:09:36,818 | WARNING | subscriber | rejected message on iot/agri/gh01/temperature: value must be a number
+2026-12-25 23:09:37,270 | INFO    | subscriber | stats: stored=84 rejected=3 duplicates=1
+2026-12-25 23:09:37,850 | WARNING | subscriber | rejected message on iot/agri/gh02/radiation: unknown metric: radiation
+2026-12-25 23:09:37,934 | WARNING | subscriber | ALERT high_temperature - gh02: Greenhouse temperature above limit (temperature=37.68 > 35)
+2026-12-25 23:09:38,881 | WARNING | subscriber | rejected message on iot/agri/gh02/soil_moisture: missing field: unit
+2026-12-25 23:09:39,913 | WARNING | subscriber | rejected message on iot/agri/gh02/temperature: duplicate event_id
+2026-12-25 23:09:40,409 | WARNING | subscriber | ALERT high_temperature - gh02: Greenhouse temperature above limit (temperature=38.95 > 35)
+2026-12-25 23:09:40,944 | WARNING | subscriber | rejected message on iot/agri/gh03/humidity: payload is not valid UTF-8 JSON
+2026-12-25 23:09:41,973 | WARNING | subscriber | rejected message on iot/agri/gh03/soil_moisture: value must be a number
+2026-12-25 23:09:42,273 | INFO    | subscriber | stats: stored=206 rejected=7 duplicates=2
+2026-12-25 23:09:43,001 | WARNING | subscriber | rejected message on iot/agri/gh03/radiation: unknown metric: radiation
+2026-12-25 23:09:43,578 | WARNING | subscriber | ALERT low_soil_moisture - gh04: Soil too dry - irrigation needed (soil_moisture=19.28 < 20)
+2026-12-25 23:09:43,742 | WARNING | subscriber | rejected message on iot/agri/gh01/temperature: value out of plausible range [-40, 80]: 999.0
+2026-12-25 23:09:44,030 | WARNING | subscriber | rejected message on iot/agri/gh04/humidity: missing field: unit
+2026-12-25 23:09:44,237 | WARNING | subscriber | missing measurements - gh01/temperature: ~1 samples absent (120s gap)
+2026-12-25 23:09:45,060 | WARNING | subscriber | rejected message on iot/agri/gh04/soil_moisture: duplicate event_id
+2026-12-25 23:09:46,049 | WARNING | subscriber | ALERT low_soil_moisture - gh04: Soil too dry - irrigation needed (soil_moisture=16.91 < 20)
+2026-12-25 23:09:46,090 | WARNING | subscriber | rejected message on iot/agri/gh04/temperature: payload is not valid UTF-8 JSON
+2026-12-25 23:09:47,121 | WARNING | subscriber | rejected message on iot/agri/gh04/humidity: value must be a number
+2026-12-25 23:09:47,273 | INFO    | subscriber | stats: stored=326 rejected=12 duplicates=3
+2026-12-25 23:09:48,152 | WARNING | subscriber | rejected message on iot/agri/gh02/radiation: unknown metric: radiation
+2026-12-25 23:09:48,278 | WARNING | subscriber | ALERT low_soil_moisture - gh04: Soil too dry - irrigation needed (soil_moisture=13.7 < 20)
+2026-12-25 23:09:49,183 | WARNING | subscriber | rejected message on iot/agri/gh01/temperature: missing field: unit
+2026-12-25 23:09:49,274 | WARNING | subscriber | device offline - gh03: no reading received for 3s (limit 3s)
+2026-12-25 23:09:50,090 | INFO    | subscriber | device recovered - gh03 is sending again
+2026-12-25 23:09:50,090 | WARNING | subscriber | missing measurements - gh03/humidity: ~10 samples absent (660s gap)
+2026-12-25 23:09:50,132 | WARNING | subscriber | missing measurements - gh03/soil_moisture: ~10 samples absent (660s gap)
+2026-12-25 23:09:50,173 | WARNING | subscriber | missing measurements - gh03/temperature: ~10 samples absent (660s gap)
+2026-12-25 23:09:50,214 | WARNING | subscriber | rejected message on iot/agri/gh04/humidity: duplicate event_id
+2026-12-25 23:09:50,750 | WARNING | subscriber | ALERT low_soil_moisture - gh04: Soil too dry - irrigation needed (soil_moisture=9.88 < 20)
+2026-12-25 23:09:51,245 | WARNING | subscriber | rejected message on iot/agri/gh04/soil_moisture: payload is not valid UTF-8 JSON
+2026-12-25 23:09:52,274 | INFO    | subscriber | stats: stored=447 rejected=15 duplicates=4
+2026-12-25 23:09:52,276 | WARNING | subscriber | rejected message on iot/agri/gh04/temperature: value must be a number
+2026-12-25 23:09:53,224 | WARNING | subscriber | ALERT low_soil_moisture - gh04: Soil too dry - irrigation needed (soil_moisture=7.35 < 20)
+2026-12-25 23:09:53,307 | WARNING | subscriber | rejected message on iot/agri/gh01/radiation: unknown metric: radiation
+2026-12-25 23:09:54,337 | WARNING | subscriber | rejected message on iot/agri/gh01/soil_moisture: missing field: unit
+2026-12-25 23:09:55,368 | WARNING | subscriber | rejected message on iot/agri/gh01/temperature: duplicate event_id
+2026-12-25 23:09:55,697 | WARNING | subscriber | ALERT low_soil_moisture - gh04: Soil too dry - irrigation needed (soil_moisture=5 < 20)
+2026-12-25 23:09:56,398 | WARNING | subscriber | rejected message on iot/agri/gh02/humidity: payload is not valid UTF-8 JSON
+2026-12-25 23:09:57,274 | INFO    | subscriber | stats: stored=569 rejected=19 duplicates=5
+2026-12-25 23:09:57,429 | WARNING | subscriber | rejected message on iot/agri/gh02/soil_moisture: value must be a number
+2026-12-25 23:09:58,460 | WARNING | subscriber | rejected message on iot/agri/gh02/radiation: unknown metric: radiation
+2026-12-25 23:09:59,491 | WARNING | subscriber | rejected message on iot/agri/gh03/humidity: missing field: unit
+2026-12-25 23:10:00,523 | WARNING | subscriber | rejected message on iot/agri/gh03/soil_moisture: duplicate event_id
+2026-12-25 23:10:01,554 | WARNING | subscriber | rejected message on iot/agri/gh03/temperature: payload is not valid UTF-8 JSON
+2026-12-25 23:10:02,275 | INFO    | subscriber | stats: stored=688 rejected=23 duplicates=6
+2026-12-25 23:10:05,177 | WARNING | subscriber | broker connection lost (Normal disconnection) - reconnecting automatically
+2026-12-25 23:10:05,177 | INFO    | subscriber | subscriber stopped

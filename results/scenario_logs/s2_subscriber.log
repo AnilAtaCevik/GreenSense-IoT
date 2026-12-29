@@ -1,0 +1,40 @@
+2026-12-25 23:10:06,970 | INFO    | subscriber | subscriber started - waiting for messages (Ctrl+C to stop)
+2026-12-25 23:10:06,971 | INFO    | subscriber | connected to broker, subscribed to iot/agri/+/+ (session_present=False)
+2026-12-25 23:10:11,970 | INFO    | subscriber | stats: stored=57 rejected=0 duplicates=0
+2026-12-25 23:10:12,199 | WARNING | subscriber | rejected message on iot/agri/gh01/humidity: missing measurement (value is null)
+2026-12-25 23:10:12,933 | WARNING | subscriber | missing measurements - gh01/humidity: ~1 samples absent (120s gap)
+2026-12-25 23:10:14,711 | WARNING | subscriber | ALERT high_temperature - gh02: Greenhouse temperature above limit (temperature=37.68 > 35)
+2026-12-25 23:10:16,915 | WARNING | subscriber | ALERT high_temperature - gh02: Greenhouse temperature above limit (temperature=38.51 > 35)
+2026-12-25 23:10:16,971 | INFO    | subscriber | stats: stored=137 rejected=1 duplicates=0
+2026-12-25 23:10:18,406 | WARNING | subscriber | broker connection lost (Unspecified error) - reconnecting automatically
+2026-12-25 23:10:21,971 | INFO    | subscriber | stats: stored=161 rejected=1 duplicates=0
+2026-12-25 23:10:26,972 | INFO    | subscriber | stats: stored=161 rejected=1 duplicates=0
+2026-12-25 23:10:31,972 | INFO    | subscriber | stats: stored=161 rejected=1 duplicates=0
+2026-12-25 23:10:33,410 | INFO    | subscriber | connected to broker, subscribed to iot/agri/+/+ (session_present=True)
+2026-12-25 23:10:33,413 | WARNING | subscriber | rejected message on iot/agri/gh04/humidity: duplicate event_id
+2026-12-25 23:10:36,973 | INFO    | subscriber | stats: stored=220 rejected=1 duplicates=1
+2026-12-25 23:10:38,071 | WARNING | subscriber | ALERT low_soil_moisture - gh04: Soil too dry - irrigation needed (soil_moisture=19.28 < 20)
+2026-12-25 23:10:38,316 | WARNING | subscriber | rejected message on iot/agri/gh01/temperature: value out of plausible range [-40, 80]: 999.0
+2026-12-25 23:10:39,051 | WARNING | subscriber | missing measurements - gh01/temperature: ~1 samples absent (120s gap)
+2026-12-25 23:10:40,277 | WARNING | subscriber | ALERT low_soil_moisture - gh04: Soil too dry - irrigation needed (soil_moisture=17.63 < 20)
+2026-12-25 23:10:41,973 | INFO    | subscriber | stats: stored=300 rejected=2 duplicates=1
+2026-12-25 23:10:42,305 | WARNING | subscriber | ALERT low_soil_moisture - gh04: Soil too dry - irrigation needed (soil_moisture=16.4 < 20)
+2026-12-25 23:10:44,512 | WARNING | subscriber | ALERT low_soil_moisture - gh04: Soil too dry - irrigation needed (soil_moisture=14.51 < 20)
+2026-12-25 23:10:44,978 | WARNING | subscriber | device offline - gh03: no reading received for 3s (limit 3s)
+2026-12-25 23:10:46,716 | WARNING | subscriber | ALERT low_soil_moisture - gh04: Soil too dry - irrigation needed (soil_moisture=11.82 < 20)
+2026-12-25 23:10:46,974 | INFO    | subscriber | stats: stored=382 rejected=2 duplicates=1
+2026-12-25 23:10:47,757 | INFO    | subscriber | device recovered - gh03 is sending again
+2026-12-25 23:10:47,758 | WARNING | subscriber | missing measurements - gh03/humidity: ~10 samples absent (660s gap)
+2026-12-25 23:10:47,819 | WARNING | subscriber | missing measurements - gh03/soil_moisture: ~10 samples absent (660s gap)
+2026-12-25 23:10:47,880 | WARNING | subscriber | missing measurements - gh03/temperature: ~10 samples absent (660s gap)
+2026-12-25 23:10:48,738 | WARNING | subscriber | ALERT low_soil_moisture - gh04: Soil too dry - irrigation needed (soil_moisture=9.88 < 20)
+2026-12-25 23:10:50,944 | WARNING | subscriber | ALERT low_soil_moisture - gh04: Soil too dry - irrigation needed (soil_moisture=8.37 < 20)
+2026-12-25 23:10:51,974 | INFO    | subscriber | stats: stored=463 rejected=2 duplicates=1
+2026-12-25 23:10:53,151 | WARNING | subscriber | ALERT low_soil_moisture - gh04: Soil too dry - irrigation needed (soil_moisture=6.69 < 20)
+2026-12-25 23:10:55,357 | WARNING | subscriber | ALERT low_soil_moisture - gh04: Soil too dry - irrigation needed (soil_moisture=5 < 20)
+2026-12-25 23:10:56,975 | INFO    | subscriber | stats: stored=545 rejected=2 duplicates=1
+2026-12-25 23:10:57,562 | WARNING | subscriber | ALERT low_soil_moisture - gh04: Soil too dry - irrigation needed (soil_moisture=5 < 20)
+2026-12-25 23:11:01,975 | INFO    | subscriber | stats: stored=627 rejected=2 duplicates=1
+2026-12-25 23:11:06,976 | INFO    | subscriber | stats: stored=688 rejected=2 duplicates=1
+2026-12-25 23:11:08,718 | WARNING | subscriber | broker connection lost (Normal disconnection) - reconnecting automatically
+2026-12-25 23:11:08,720 | INFO    | subscriber | subscriber stopped

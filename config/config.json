@@ -1,0 +1,42 @@
+{
+  "project": "GreenSense - Smart Greenhouse Monitoring (simulated IoT)",
+  "mqtt": {
+    "host": "127.0.0.1",
+    "port": 1883,
+    "base_topic": "iot/agri",
+    "control_topic": "iot/control/simulator",
+    "qos": 1,
+    "keepalive": 30
+  },
+  "database": { "path": "data/iot.db" },
+  "logging": { "file": "logs/events.log", "level": "INFO" },
+  "dataset": {
+    "seed": 42,
+    "start": "2026-06-01T06:00:00Z",
+    "ticks": 60,
+    "tick_seconds": 60,
+    "devices": ["gh01", "gh02", "gh03", "gh04"]
+  },
+  "simulator": {
+    "interval_s": 1.0,
+    "speed": 1.0,
+    "loop": false,
+    "fault_every": 25
+  },
+  "ingest": {
+    "no_data_timeout_s": 15,
+    "alert_cooldown_s": 30,
+    "gap_factor": 1.5,
+    "max_payload_bytes": 1024
+  },
+  "metrics": {
+    "temperature":   { "unit": "C", "min": -40, "max": 80 },
+    "humidity":      { "unit": "%", "min": 0,   "max": 100 },
+    "soil_moisture": { "unit": "%", "min": 0,   "max": 100 }
+  },
+  "rules": [
+    { "name": "high_temperature", "metric": "temperature",   "operator": ">", "threshold": 35.0, "severity": "critical", "message": "Greenhouse temperature above limit" },
+    { "name": "low_soil_moisture", "metric": "soil_moisture", "operator": "<", "threshold": 20.0, "severity": "warning",  "message": "Soil too dry - irrigation needed" },
+    { "name": "high_humidity",    "metric": "humidity",      "operator": ">", "threshold": 90.0, "severity": "warning",  "message": "Humidity above limit (fungus risk)" }
+  ]
+}

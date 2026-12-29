@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.env
+config/mosquitto_passwd
+config/mosquitto_acl
+config/mosquitto.local.conf
+data/*.db*
+data/mosquitto/
+logs/
+.pytest_cache/

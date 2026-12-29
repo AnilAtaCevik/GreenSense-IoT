@@ -1,0 +1,136 @@
+[
+  {
+    "scenario": "1_normal_alert_invalid",
+    "source_rows": 690,
+    "valid_source_rows": 688,
+    "stored": 688,
+    "distinct_event_ids": 688,
+    "rejected_by_reason": {
+      "duplicate event_id": 6,
+      "missing field: unit": 5,
+      "missing measurement (value is null)": 1,
+      "payload is not valid UTF-8 JSON": 6,
+      "unknown metric: radiation": 5,
+      "value must be a number": 5,
+      "value out of range": 1
+    },
+    "alerts_by_rule_device": [
+      [
+        "high_temperature",
+        "gh02",
+        2
+      ],
+      [
+        "low_soil_moisture",
+        "gh04",
+        6
+      ],
+      [
+        "no_data",
+        "gh03",
+        1
+      ]
+    ],
+    "connection_events": [
+      "subscriber: connected to broker, subscribed to iot/agri/+/+ (session_present=False)",
+      "simulator: connected to broker",
+      "simulator: disconnected from broker (Normal disconnection) - will retry",
+      "subscriber: broker connection lost (Normal disconnection) - reconnecting automatically"
+    ],
+    "gap_events": [
+      "missing measurements - gh01/humidity: ~1 samples absent (120s gap)",
+      "missing measurements - gh01/temperature: ~1 samples absent (120s gap)",
+      "missing measurements - gh03/humidity: ~10 samples absent (660s gap)",
+      "missing measurements - gh03/soil_moisture: ~10 samples absent (660s gap)",
+      "missing measurements - gh03/temperature: ~10 samples absent (660s gap)"
+    ]
+  },
+  {
+    "scenario": "2_broker_interruption",
+    "source_rows": 690,
+    "valid_source_rows": 688,
+    "stored": 688,
+    "distinct_event_ids": 688,
+    "rejected_by_reason": {
+      "duplicate event_id": 1,
+      "missing measurement (value is null)": 1,
+      "value out of range": 1
+    },
+    "alerts_by_rule_device": [
+      [
+        "high_temperature",
+        "gh02",
+        2
+      ],
+      [
+        "low_soil_moisture",
+        "gh04",
+        10
+      ],
+      [
+        "no_data",
+        "gh03",
+        1
+      ]
+    ],
+    "connection_events": [
+      "subscriber: connected to broker, subscribed to iot/agri/+/+ (session_present=False)",
+      "simulator: connected to broker",
+      "simulator: disconnected from broker (Unspecified error) - will retry",
+      "subscriber: broker connection lost (Unspecified error) - reconnecting automatically",
+      "simulator: connected to broker",
+      "subscriber: connected to broker, subscribed to iot/agri/+/+ (session_present=True)",
+      "simulator: disconnected from broker (Normal disconnection) - will retry",
+      "subscriber: broker connection lost (Normal disconnection) - reconnecting automatically"
+    ],
+    "gap_events": [
+      "missing measurements - gh01/humidity: ~1 samples absent (120s gap)",
+      "missing measurements - gh01/temperature: ~1 samples absent (120s gap)",
+      "missing measurements - gh03/humidity: ~10 samples absent (660s gap)",
+      "missing measurements - gh03/soil_moisture: ~10 samples absent (660s gap)",
+      "missing measurements - gh03/temperature: ~10 samples absent (660s gap)"
+    ]
+  },
+  {
+    "scenario": "3_subscriber_interruption",
+    "source_rows": 690,
+    "valid_source_rows": 688,
+    "stored": 688,
+    "distinct_event_ids": 688,
+    "rejected_by_reason": {
+      "missing measurement (value is null)": 1,
+      "value out of range": 1
+    },
+    "alerts_by_rule_device": [
+      [
+        "high_temperature",
+        "gh02",
+        2
+      ],
+      [
+        "low_soil_moisture",
+        "gh04",
+        8
+      ],
+      [
+        "no_data",
+        "gh03",
+        1
+      ]
+    ],
+    "connection_events": [
+      "subscriber: connected to broker, subscribed to iot/agri/+/+ (session_present=False)",
+      "simulator: connected to broker",
+      "subscriber: connected to broker, subscribed to iot/agri/+/+ (session_present=True)",
+      "simulator: disconnected from broker (Normal disconnection) - will retry",
+      "subscriber: broker connection lost (Normal disconnection) - reconnecting automatically"
+    ],
+    "gap_events": [
+      "missing measurements - gh01/humidity: ~1 samples absent (120s gap)",
+      "missing measurements - gh01/temperature: ~1 samples absent (120s gap)",
+      "missing measurements - gh03/humidity: ~10 samples absent (660s gap)",
+      "missing measurements - gh03/soil_moisture: ~10 samples absent (660s gap)",
+      "missing measurements - gh03/temperature: ~10 samples absent (660s gap)"
+    ]
+  }
+]

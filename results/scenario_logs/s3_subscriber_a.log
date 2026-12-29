@@ -1,0 +1,8 @@
+2026-12-25 23:11:10,491 | INFO    | subscriber | subscriber started - waiting for messages (Ctrl+C to stop)
+2026-12-25 23:11:10,491 | INFO    | subscriber | connected to broker, subscribed to iot/agri/+/+ (session_present=False)
+2026-12-25 23:11:15,491 | INFO    | subscriber | stats: stored=58 rejected=0 duplicates=0
+2026-12-25 23:11:15,666 | WARNING | subscriber | rejected message on iot/agri/gh01/humidity: missing measurement (value is null)
+2026-12-25 23:11:16,400 | WARNING | subscriber | missing measurements - gh01/humidity: ~1 samples absent (120s gap)
+2026-12-25 23:11:18,175 | WARNING | subscriber | ALERT high_temperature - gh02: Greenhouse temperature above limit (temperature=37.68 > 35)
+2026-12-25 23:11:20,377 | WARNING | subscriber | ALERT high_temperature - gh02: Greenhouse temperature above limit (temperature=38.51 > 35)
+2026-12-25 23:11:20,492 | INFO    | subscriber | stats: stored=138 rejected=1 duplicates=0

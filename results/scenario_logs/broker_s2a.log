@@ -1,0 +1,13 @@
+1798240205: Warning: Mosquitto should not be run as root/administrator.
+1798240205: mosquitto version 2.0.18 starting
+1798240205: Config loaded from /tmp/iot_scn_mosq.conf.
+1798240205: Opening ipv4 listen socket on port 18883.
+1798240205: mosquitto version 2.0.18 running
+1798240206: New connection from 127.0.0.1:56601 on port 18883.
+1798240206: New client connected from 127.0.0.1:56601 as iot-subscriber (p2, c0, k30, u'subscriber').
+1798240208: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240208: New connection from 127.0.0.1:33061 on port 18883.
+1798240208: New client connected from 127.0.0.1:33061 as iot-simulator (p2, c1, k30, u'simulator').
+1798240211: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240214: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240217: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.

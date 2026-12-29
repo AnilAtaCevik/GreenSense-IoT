@@ -1,0 +1,32 @@
+1798240268: Warning: Mosquitto should not be run as root/administrator.
+1798240268: mosquitto version 2.0.18 starting
+1798240268: Config loaded from /tmp/iot_scn_mosq.conf.
+1798240268: Opening ipv4 listen socket on port 18883.
+1798240268: mosquitto version 2.0.18 running
+1798240270: New connection from 127.0.0.1:59887 on port 18883.
+1798240270: New client connected from 127.0.0.1:59887 as iot-subscriber (p2, c0, k30, u'subscriber').
+1798240271: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240271: New connection from 127.0.0.1:55137 on port 18883.
+1798240271: New client connected from 127.0.0.1:55137 as iot-simulator (p2, c1, k30, u'simulator').
+1798240274: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240277: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240280: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240281: Client iot-subscriber closed its connection.
+1798240283: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240286: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240289: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240289: New connection from 127.0.0.1:41405 on port 18883.
+1798240289: New client connected from 127.0.0.1:41405 as iot-subscriber (p2, c0, k30, u'subscriber').
+1798240292: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240295: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240298: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240301: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240304: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240307: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240310: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240313: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240315: Client iot-simulator disconnected.
+1798240316: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240317: Client iot-subscriber disconnected.
+1798240317: mosquitto version 2.0.18 terminating
+1798240317: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.

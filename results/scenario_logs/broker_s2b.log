@@ -1,0 +1,27 @@
+1798240226: Warning: Mosquitto should not be run as root/administrator.
+1798240226: mosquitto version 2.0.18 starting
+1798240226: Config loaded from /tmp/iot_scn_mosq.conf.
+1798240226: Opening ipv4 listen socket on port 18883.
+1798240226: mosquitto version 2.0.18 running
+1798240229: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240232: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240233: New connection from 127.0.0.1:45661 on port 18883.
+1798240233: New client connected from 127.0.0.1:45661 as iot-simulator (p2, c1, k30, u'simulator').
+1798240233: New connection from 127.0.0.1:32779 on port 18883.
+1798240233: New client connected from 127.0.0.1:32779 as iot-subscriber (p2, c0, k30, u'subscriber').
+1798240235: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240238: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240241: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240244: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240247: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240250: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240253: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240256: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240259: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240262: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240265: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240266: Client iot-simulator disconnected.
+1798240268: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
+1798240268: Client iot-subscriber disconnected.
+1798240268: mosquitto version 2.0.18 terminating
+1798240268: Saving in-memory database to /tmp/iot_scn_mosq//mosquitto.db.
